@@ -10,6 +10,7 @@
 
 
 @layer base {
+<<<<<<< HEAD
 <<<<<<< Updated upstream
 =======
   html,
@@ -32,6 +33,12 @@
   }
   .skip-link:focus { transform: translateY(0); }
 >>>>>>> Stashed changes
+=======
+  html,
+  body {
+    background-color: #fff;
+  }
+>>>>>>> bd8e032bb4ab8109b2ffdbb7824924600f1505e6
   h1 {
     font-size: var(--text-4xl);
     font-weight: var(--font-weight-bold);
