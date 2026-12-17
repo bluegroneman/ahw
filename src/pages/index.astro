@@ -24,8 +24,12 @@ const c4cContent = `
 `;
 ---
 <Layout title="Almost Home Wyoming">
+<<<<<<< Updated upstream
 	<Banner />
 	<main>
+=======
+	<!--<Banner />-->
+>>>>>>> Stashed changes
 	<div class="wrapper">
       <Hero
         headline="Almost Home Wyoming"
@@ -33,28 +37,28 @@ const c4cContent = `
         imageSrc="https://pub-14b6e6c1e28d49cbb9491101304b9098.r2.dev/lavender-cover.jpg"
       />
       <div class="">
-        <div class="mx-auto max-w-4xl py-16 px-6 sm:pt-20 sm:pb-24 lg:max-w-7xl lg:px-8 lg:pt-24">
-          <div class="mt-12 grid md:grid-cols-2 lg:grid-cols-3 sm:grid-cols-1 gap-x-6 gap-y-12 lg:mt-16 lg:gap-x-8 lg:gap-y-16">
-            <div class="bg-gradient-to-r from-purple-800 to-t-teal p-6 rounded">
+        <div class="mx-auto max-w-7xl px-6 pb-20 lg:px-8">
+          <div class="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+            <div class="bg-slate-800 p-8 rounded-2xl">
               <div>
                 <span class="flex h-24 w-24 items-center justify-center rounded-md">
                   <Image
                     src={HeartHands}
-                    alt="Hand holding a house outline"
+                    alt=""
                   />
                 </span>
               </div>
               <div class="mt-6">
                 <h2 class="text-3xl font-medium text-white">About us</h2>
                 <p class="mt-2 text-base text-white">Learn more about our mission and story</p>
-                <SecondaryBtn link="/about/">Read On</SecondaryBtn>
+                <SecondaryBtn link="/about/">More about us</SecondaryBtn>
               </div>
             </div>
-            <div class="bg-gradient-to-r from-t-teal to-indigo-400 p-6 rounded">
+            <div class="bg-teal-900 p-8 rounded-2xl">
               <div>
                 <span class="flex h-24 w-24 items-center justify-center rounded-md">
                   <!-- Heroicon name: outline/heart -->
-                  <Image src={HeartHands} alt="Two hands making a heart outline"/>
+                  <Image src={HeartHands} alt=""/>
                 </span>
               </div>
               <div class="mt-6">
@@ -63,11 +67,11 @@ const c4cContent = `
                 <SecondaryBtn link="/donate/">Donate</SecondaryBtn>
               </div>
             </div>
-            <div class="bg-gradient-to-l from-purple-800 to-indigo-400 p-6 rounded">
+            <div class="bg-indigo-900 p-8 rounded-2xl">
               <div>
                 <span class="flex h-24 w-24 items-center justify-center rounded-md">
                   <!-- Heroicon name: outline/users -->
-                  <Image src={HeartHouse} alt="Outline of a hosue with a heart in the center"/>
+                  <Image src={HeartHouse} alt=""/>
                 </span>
 
               </div>
@@ -81,9 +85,9 @@ const c4cContent = `
         </div>
       </div>
 
-      <div class="relative max-w-7xl mx-auto">
-        <Hero imageSrc="https://pub-14b6e6c1e28d49cbb9491101304b9098.r2.dev/first-interstate-bank-check.jpg" headline="Our stories" body="Read about our organization"></Hero>
-        <div class="mx-auto mt-16 grid max-w-2xl auto-rows-fr grid-cols-1 gap-8 sm:mt-20 lg:mx-0 lg:max-w-none lg:grid-cols-3">
+      <div class="relative max-w-7xl mx-auto px-6 lg:px-8">
+        <Hero imageSrc="https://pub-14b6e6c1e28d49cbb9491101304b9098.r2.dev/first-interstate-bank-check.jpg" headline="Our stories" body="Read about our organization" level={2}></Hero>
+        <div class="mx-auto grid max-w-2xl auto-rows-fr grid-cols-1 gap-6 lg:mx-0 lg:max-w-none lg:grid-cols-3">
           {stories.map((story, index) => (
             <Card story={story} key={index}></Card>
           ))}
@@ -95,5 +99,4 @@ const c4cContent = `
           <BentoGrid content={c4cContent} imageSrc="images/2024-C4C-collage.jpeg"></BentoGrid>
       </div>
     </div>
-  </main>
 </Layout>

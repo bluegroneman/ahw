@@ -1,0 +1,15 @@
+{{!< default}}
+
+{{#post}}
+<main class="relative mx-auto">
+  {{> "hero" headline=title body=custom_excerpt imageSrc=feature_image}}
+  
+  {{#get "posts"}}
+    <section class="mt-12 max-w-lg mx-auto grid gap-5 lg:grid-cols-3 lg:max-w-none px-6">
+      {{#foreach posts}}
+        {{> "card"}}
+      {{/foreach}}
+    </section>
+  {{/get}}
+</main>
+{{/post}}

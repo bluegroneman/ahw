@@ -1,0 +1,17 @@
+{{!< default}}
+
+{{#post}}
+<article class="{{post_class}}">
+    {{> "hero" 
+        headline=title 
+        imageSrc=feature_image 
+        body=custom_excerpt
+    }}
+
+    <div class="relative mx-auto max-w-prose text-lg px-6" aria-hidden="true">
+        <div class="prose prose-lg prose-indigo mx-auto mt-6 text-gray-500 paragraph">
+            {{content}}
+        </div>
+    </div>
+</article>
+{{/post}}

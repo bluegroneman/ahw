@@ -1,0 +1,70 @@
+<nav class="bg-t-teal" data-testid="header-navigation">
+  <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+    <div class="flex h-16 items-center justify-between">
+      <div class="flex items-center">
+        <div class="flex-shrink-0">
+          <a href="{{@site.url}}">
+            <img
+              src="https://pub-14b6e6c1e28d49cbb9491101304b9098.r2.dev/AHW_logo-white-no-text.png"
+              class="h-8 w-auto sm:h-10"
+              alt="{{@site.title}}"
+            />
+          </a>
+        </div>
+        <div class="hidden sm:ml-6 sm:block">
+          <div class="flex space-x-4">
+            {{#foreach navigation}}
+              <a
+                href="{{url absolute="true"}}"
+                class="rounded-md px-3 py-2 text-sm font-bold text-white hover:text-white {{#if current}}nav-current{{/if}}"
+              >
+                {{label}}
+              </a>
+            {{/foreach}}
+          </div>
+        </div>
+      </div>
+      <div class="hidden sm:ml-6 sm:block">
+        <div class="flex items-center">
+          <a href="/donate/" class="uppercase inline-flex items-center rounded-md bg-indigo-600 px-3 py-2 text-sm font-semibold text-white shadow-sm hover:bg-indigo-500 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-600">
+            Donate
+          </a>
+        </div>
+      </div>
+      <div class="-mr-2 flex sm:hidden">
+        <!-- Mobile menu button -->
+        <button type="button" class="inline-flex items-center justify-center rounded-md p-2 text-white hover:bg-teal-600 focus:outline-none focus:ring-2 focus:ring-inset focus:ring-white" aria-controls="mobile-menu" aria-expanded="false" id="mobile-menu-button">
+          <span class="sr-only">Open main menu</span>
+          <svg class="block h-6 w-6" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+          </svg>
+          <svg class="hidden h-6 w-6" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Mobile menu, show/hide based on menu state. -->
+  <div class="hidden sm:hidden" id="mobile-menu">
+    <div class="space-y-1 px-2 pb-3 pt-2">
+      {{#foreach navigation}}
+        <a
+          href="{{url absolute="true"}}"
+          class="block font-semibold text-white hover:text-sky-100 sm:text-sm md:text-lg tracking-wide {{#if current}}nav-current{{/if}}"
+        >
+          {{label}}
+        </a>
+      {{/foreach}}
+      <a href="/donate/" class="block font-semibold text-white hover:text-sky-100 sm:text-sm md:text-lg tracking-wide">Donate</a>
+    </div>
+  </div>
+</nav>
+
+<script>
+  document.getElementById('mobile-menu-button').addEventListener('click', function() {
+    var menu = document.getElementById('mobile-menu');
+    menu.classList.toggle('hidden');
+  });
+</script>

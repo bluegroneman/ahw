@@ -4,7 +4,7 @@ export let story = {}
 </script>
   <div class="relative isolate flex flex-col justify-end overflow-hidden rounded-2xl px-8 pb-8 pt-80 sm:pt-48 lg:pt-80">
     {#if story.data.imgSrc}
-      <img src={story.data.imgSrc} alt={"Almost Home Image"} class="absolute inset-0 -z-10 h-full w-full object-cover"/>
+      <img src={story.data.imgSrc} alt="" class="absolute inset-0 -z-10 h-full w-full object-cover"/>
     {:else}
       <div class="h-full bg-gradient-to-r from-purple-800 to-t-teal p-6 rounded"></div>
     {/if}
@@ -24,7 +24,7 @@ export let story = {}
         {story.data.title}
       </a>
     </h3>
-    <h4 class="mt-5 line-clamp-3 text-sm leading-6 text-gray-300">
+    <p class="mt-3 line-clamp-3 text-base leading-6 text-white">
       {story.data.subTitle}
-    </h4>
+    </p>
   </div>

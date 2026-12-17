@@ -1,0 +1,26 @@
+{
+  "name": "ahw-ghost-theme",
+  "version": "1.0.0",
+  "author": "blue@groneman.org",
+  "description": "Ghost theme for Almost Home Wyoming",
+  "engines": {
+    "ghost": ">=5.0.0"
+  },
+  "scripts": {
+    "dev": "npx @tailwindcss/cli -i assets/css/main.css -o assets/css/built.css --watch",
+    "build": "npx @tailwindcss/cli -i assets/css/main.css -o assets/css/built.css --minify",
+    "zip": "npm run build && zip -r ahw-ghost-theme.zip . -x \"node_modules/*\" \"assets/css/main.css\" \"package-lock.json\""
+  },
+  "keywords": [
+    "ghost-theme"
+  ],
+  "author": "Junie",
+  "license": "MIT",
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.1.8",
+    "tailwindcss": "^4.3.3"
+  },
+  "dependencies": {
+    "@tailwindcss/cli": "^4.3.3"
+  }
+}

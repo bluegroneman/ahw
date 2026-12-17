@@ -10,6 +10,28 @@
 
 
 @layer base {
+<<<<<<< Updated upstream
+=======
+  html,
+  body {
+    background-color: #fff;
+    color: #1e293b;
+  }
+  body { line-height: 1.6; }
+  :focus-visible { outline: 3px solid #7c3aed; outline-offset: 3px; }
+  .skip-link {
+    position: fixed;
+    top: 0.75rem;
+    left: 0.75rem;
+    z-index: 100;
+    padding: 0.75rem 1rem;
+    background: white;
+    color: #312e81;
+    font-weight: 700;
+    transform: translateY(-200%);
+  }
+  .skip-link:focus { transform: translateY(0); }
+>>>>>>> Stashed changes
   h1 {
     font-size: var(--text-4xl);
     font-weight: var(--font-weight-bold);
@@ -24,8 +46,8 @@
     padding-top: 1.2rem;
     padding-bottom: 1.4rem;
     font-size: var(--text-lg);
-    font-kerning: var(--leading-loose);
-    color: var(--color-gray-600);
+    line-height: 1.8;
+    color: #334155;
     margin: 0 auto 0 auto;
   }
   .paragraph > p > strong {
@@ -34,9 +56,9 @@
     font-weight: var(--font-weight-bold);
   }
   article a {
-    color: var(--color-purple-600);
-    text-decoration-color: var(--color-purple-600);
-    text-decoration-line: underline;
-    @apply inline-flex items-center rounded-md bg-purple-400/10 px-2 py-1 text-xs font-medium text-purple-400 ring-1 ring-purple-400/30 ring-inset;
+    color: #6b21a8;
+    text-decoration: underline;
+    text-underline-offset: 0.15em;
   }
+  article.paragraph { padding-inline: 1.5rem; }
 }

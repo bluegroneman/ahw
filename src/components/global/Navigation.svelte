@@ -1,5 +1,4 @@
 <script>
-  import PrimaryBtn from "./PrimaryBtn.svelte";
   import Hamburger from './Hamburger.svelte';
   let navItems = [
     {
@@ -19,11 +18,9 @@
       link: "/stories",
     },
   ];
-
-  let navToggled = false;
 </script>
 
-<nav class="bg-t-teal" data-testid="header-navigation">
+<nav class="relative bg-teal-800" aria-label="Main navigation" data-testid="header-navigation">
   <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
     <div class="flex h-16 items-center justify-between">
       <div class="flex items-center">
@@ -49,20 +46,15 @@
       </div>
       <div class="hidden sm:ml-6 sm:block">
         <div class="flex items-center">
-          <button type="button" class="rounded-full p-1 hover:text-white focus:outline-none focus:ring-2 focus:ring-white focus:ring-offset-2 focus:ring-offset-gray-800">
-            <PrimaryBtn class="uppercase" link="/donate/">Donate</PrimaryBtn>
-          </button>
+          <div class="rounded-full p-1 hover:text-white focus-within:ring-2 focus-within:ring-white focus-within:ring-offset-2 focus-within:ring-offset-gray-800">
+            <a class="flex items-center justify-center rounded-md border border-transparent bg-white px-4 py-3 text-base font-medium uppercase text-orange-800 shadow-sm hover:bg-indigo-50 sm:px-8" href="/donate/">Donate</a>
+          </div>
         </div>
-      </div>
-      <div class="-mr-2 flex sm:hidden">
-        <Hamburger bind:open={navToggled}/>
       </div>
     </div>
   </div>
 
-  <!-- Mobile menu, show/hide based on menu state. -->
-  {#if navToggled}
-  <div id="mobile-menu">
+  <Hamburger>
     <div class="space-y-1 px-2 pb-3 pt-2">
       {#each navItems as item}
           <a
@@ -73,6 +65,5 @@
           </a>
         {/each}
     </div>
-  </div>
-  {/if}
+  </Hamburger>
 </nav>

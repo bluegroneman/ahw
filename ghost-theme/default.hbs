@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="{{@site.locale}}">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="{{asset "css/built.css"}}" />
+    <title>{{meta_title}}</title>
+    {{ghost_head}}
+</head>
+<body class="{{body_class}}">
+    {{navigation}}
+
+    <div class="relative pb-32 sm:pb-24">
+        <main class="mx-auto">
+            {{{body}}}
+        </main>
+    </div>
+
+    <div class="flex justify-around">
+        {{> "footer"}}
+    </div>
+
+    {{> "banner"}}
+
+    {{{block "scripts"}}}
+
+    {{ghost_foot}}
+</body>
+</html>

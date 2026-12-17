@@ -22,8 +22,8 @@ const navigation = {
         </div>
       {/each}
     </nav>
-    <p class="text-gray-600 hover:text-gray-800">
-      &copy; 2025 Almost Home Wyoming, Inc. All rights reserved. - built by <a href="https://blue.groneman.org" class="text-base text-gray-500 hover:text-gray-900">Blue</a>
+    <p class="text-center text-gray-600">
+      &copy; 2025 Almost Home Wyoming, Inc. All rights reserved. - built by <a href="https://blue.groneman.org" class="text-base text-gray-700 underline underline-offset-2 hover:text-gray-900">Blue</a>
     </p>
   </div>
 </footer>

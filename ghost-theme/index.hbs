@@ -1,0 +1,107 @@
+{{!< default}}
+
+<div class="wrapper">
+  {{#get "pages" slug="home" limit="1"}}
+    {{#foreach pages}}
+      {{> "hero" 
+          headline=title 
+          body=custom_excerpt 
+          imageSrc=feature_image
+      }}
+    {{/foreach}}
+  {{else}}
+    {{> "hero" 
+        headline="Almost Home Wyoming" 
+        body="Homeless to Hopeful with just a little help" 
+        imageSrc="https://pub-14b6e6c1e28d49cbb9491101304b9098.r2.dev/lavender-cover.jpg"
+    }}
+  {{/get}}
+
+  <div class="">
+    <div class="mx-auto max-w-4xl py-16 px-6 sm:pt-20 sm:pb-24 lg:max-w-7xl lg:px-8 lg:pt-24">
+      <div class="mt-12 grid md:grid-cols-2 lg:grid-cols-3 sm:grid-cols-1 gap-x-6 gap-y-12 lg:mt-16 lg:gap-x-8 lg:gap-y-16">
+        <div class="bg-gradient-to-r from-purple-800 to-t-teal p-6 rounded">
+          <div>
+            <span class="flex h-24 w-24 items-center justify-center rounded-md">
+              <img src="{{asset "images/heart-hands-icon.svg"}}" alt="Hand holding a house outline" />
+            </span>
+          </div>
+          <div class="mt-6">
+            <h2 class="text-3xl font-medium text-white">About us</h2>
+            <p class="mt-2 text-base text-white">Learn more about our mission and story</p>
+            <a href="/about/" class="group cursor-pointer rounded my-2 inline-flex items-center justify-center py-2 px-4 text-sm font-semibold focus:outline-none focus-visible:outline-2 focus-visible:outline-offset-2 bg-t-blue text-white hover:bg-slate-700 hover:text-slate-100 active:bg-slate-800 active:text-slate-300 focus-visible:outline-slate-900">Read On</a>
+          </div>
+        </div>
+        <div class="bg-gradient-to-r from-t-teal to-indigo-400 p-6 rounded">
+          <div>
+            <span class="flex h-24 w-24 items-center justify-center rounded-md">
+              <img src="{{asset "images/heart-hands-icon.svg"}}" alt="Two hands making a heart outline" />
+            </span>
+          </div>
+          <div class="mt-6">
+            <h2 class="text-2xl font-medium text-white">Ways to Give</h2>
+            <p class="mt-2 text-base text-white">Lend a helping hand</p>
+            <a href="/donate/" class="group cursor-pointer rounded my-2 inline-flex items-center justify-center py-2 px-4 text-sm font-semibold focus:outline-none focus-visible:outline-2 focus-visible:outline-offset-2 bg-t-blue text-white hover:bg-slate-700 hover:text-slate-100 active:bg-slate-800 active:text-slate-300 focus-visible:outline-slate-900">Donate</a>
+          </div>
+        </div>
+        <div class="bg-gradient-to-l from-purple-800 to-indigo-400 p-6 rounded">
+          <div>
+            <span class="flex h-24 w-24 items-center justify-center rounded-md">
+              <img src="{{asset "images/house-heart-icon.svg"}}" alt="Outline of a hosue with a heart in the center" />
+            </span>
+          </div>
+          <div class="mt-6">
+            <h2 class="text-2xl font-medium text-white">Reach out to us</h2>
+            <p class="mt-2 text-white text-base">Please reach out with any questions or concerns, we are here to help</p>
+            <a href="/contact/" class="group cursor-pointer rounded my-2 inline-flex items-center justify-center py-2 px-4 text-sm font-semibold focus:outline-none focus-visible:outline-2 focus-visible:outline-offset-2 bg-t-blue text-white hover:bg-slate-700 hover:text-slate-100 active:bg-slate-800 active:text-slate-300 focus-visible:outline-slate-900">Contact Us</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="relative max-w-7xl mx-auto">
+    {{#get "pages" slug="stories" limit="1"}}
+      {{#foreach pages}}
+        {{> "hero" 
+            imageSrc=feature_image 
+            headline=title 
+            body=custom_excerpt
+        }}
+      {{/foreach}}
+    {{else}}
+      {{> "hero" 
+          imageSrc="https://pub-14b6e6c1e28d49cbb9491101304b9098.r2.dev/first-interstate-bank-check.jpg" 
+          headline="Our stories" 
+          body="Read about our organization"
+      }}
+    {{/get}}
+    <div class="mx-auto mt-16 grid max-w-2xl auto-rows-fr grid-cols-1 gap-8 sm:mt-20 lg:mx-0 lg:max-w-none lg:grid-cols-3">
+      {{#foreach posts}}
+        {{> "card"}}
+      {{/foreach}}
+    </div>
+  </div>
+
+  {{> "video-cta"}}
+  
+  <div class="bg-white">
+    {{#get "pages" slug="home" limit="1"}}
+      {{#foreach pages}}
+        {{> "bento-grid" 
+            title=title
+            content=html
+            imageSrc=feature_image
+            imageAlt=title
+        }}
+      {{/foreach}}
+    {{else}}
+      {{> "bento-grid" 
+          title="2026 Challenge for Charities"
+          content="<p>Hey friends! Today starts the giving period for the Challenge 4 Charities match program! Please consider donating to help our homeless friends. It’s simple, just go to the <a href='https://lander.fcsuite.com/erp/donate/list' class='text-purple-600 underline'>Lander Community Foundation website</a>, click on C4C donations, then scroll to Almost Home Wyoming.</p><p class='mt-4'>You can also send a check to the LCF, PO Box 1131, Lander, WY, 82520. Please remember to make the check out to the Lander Community Foundation and put Almost Home Wyoming in the notes.</p><p class='mt-4 font-medium'>Thank you for your continued support!</p>"
+          imageSrc=(asset "images/2024-C4C-collage.jpeg")
+          imageAlt="2024 C4C Collage"
+      }}
+    {{/get}}
+  </div>
+</div>
