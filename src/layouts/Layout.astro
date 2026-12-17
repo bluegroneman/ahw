@@ -26,14 +26,12 @@ const { title } = Astro.props;
 	<body>
         <a class="skip-link" href="#main-content">Skip to main content</a>
         <Navigation />
-        <div class="relative pb-32 sm:pb-24">
+        <div class="relative pb-20 sm:pb-24">
             <main id="main-content" class="mx-auto" tabindex="-1">
                 <slot />
             </main>
         </div>
-        <div class="flex justify-around">
-          <Footer />
-        </div>
+        <Footer />
         <!--<Banner />-->
 	</body>
 </html>
